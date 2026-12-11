@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: menta-linux/orchestrator
-          ref: a7938f5e04e6b98e11849de5bb4187b2275649a1
+          ref: b940ba0e80f1b3fb8f60b0d8f8fbaaa50b520aaa
           path: orchestrator
           persist-credentials: false
       - name: Install tooling (distribution packages only)
